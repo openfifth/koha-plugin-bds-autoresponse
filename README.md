@@ -35,3 +35,6 @@ The latest releases of this plugin can be obtained from the [release page](https
 
 The available configuration options are all accessible from inside the staff client under 'Home › Tools › Plugins'
 
+## Licence
+
+This plugin is licensed under the GNU Affero General Public License v3.0 or later (`AGPL-3.0-or-later`). See [LICENSE](LICENSE).
