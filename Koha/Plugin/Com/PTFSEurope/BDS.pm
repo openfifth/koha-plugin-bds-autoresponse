@@ -44,7 +44,7 @@ use IO::Pty;
 use Data::Dumper;
 
 ## Here we set our plugin version
-our $VERSION = '2.2.0';
+our $VERSION         = '2.2.0';
 our $MINIMUM_VERSION = "22.05.00.000"; 
 
 ## Here is our metadata:
