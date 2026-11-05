@@ -6,7 +6,7 @@
     "module": "Koha::Plugin::Com::PTFSEurope::BDS",
     "pm_path": "Koha/Plugin/Com/PTFSEurope/BDS.pm"
   },
-  "version": "2.2.0",
+  "version": "2.2.1",
   "previous_version": "2.2.0",
   "scripts": {
     "version:patch": "node increment_version.js patch | cat",

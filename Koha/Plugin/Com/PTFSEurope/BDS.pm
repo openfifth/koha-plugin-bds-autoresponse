@@ -44,7 +44,7 @@ use IO::Pty;
 use Data::Dumper;
 
 ## Here we set our plugin version
-our $VERSION         = '2.2.0';
+our $VERSION         = '2.2.1';
 our $MINIMUM_VERSION = "22.05.00.000"; 
 
 ## Here is our metadata:
@@ -52,7 +52,7 @@ our $metadata = {
     name            => 'BDS Marc Record Integrator',
     author          => 'Bernard Scaife',
     date_authored   => '2023-05-15',
-    date_updated    => '2026-02-18',
+    date_updated    => '2026-11-05',
     minimum_version => $MINIMUM_VERSION,
     maximum_version => undef,
     version         => $VERSION,

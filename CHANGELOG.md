@@ -6,6 +6,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [2.2.1] - 2026-11-05
+
 ### Changed
 
 - Adopt the plugin template's CI and release tooling: `npm run release:*` scripts and preflight, `DEVELOPMENT.md`, a `t/00-load.t` smoke test and the GitHub Actions workflow (regenerated from the template).
@@ -16,4 +18,5 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Add a configuration page
 - Add a tool page to allow manually triggering imports
 
-[Unreleased]: https://github.com/openfifth/koha-plugin-bds-autoresponse/compare/v2.2.0...HEAD
+[Unreleased]: https://github.com/openfifth/koha-plugin-bds-autoresponse/compare/v2.2.1...HEAD
+[2.2.1]: https://github.com/openfifth/koha-plugin-bds-autoresponse/compare/v2.2.0...v2.2.1
