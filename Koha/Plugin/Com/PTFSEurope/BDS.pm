@@ -906,9 +906,10 @@ sub get_bds_marc_files {
         $args->{ftp}->setcwd($bdsdirectory)
           or return {
             error => "Cannot change working directory $args->{ftp}->error" };
-        $rem_files =
-          $args->{ftp}->ls( $self->retrieve_data('custcodeprefix') . '*.mrc',
-            names_only => 1 );
+        $rem_files = $args->{ftp}->ls( '.',
+            names_only => 1,
+            wanted     => qr/^\Q$prefix\E.*\.mrc$/,
+        ) or return { error => "ls failed: " . $args->{ftp}->error };    
         foreach my $rmfl (@$rem_files) {
 
             $modt = $args->{ftp}->stat($rmfl)->mtime;
