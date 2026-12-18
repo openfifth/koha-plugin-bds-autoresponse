@@ -906,6 +906,7 @@ sub get_bds_marc_files {
         $args->{ftp}->setcwd($bdsdirectory)
           or return {
             error => "Cannot change working directory $args->{ftp}->error" };
+        my $prefix = $self->retrieve_data('custcodeprefix');
         $rem_files = $args->{ftp}->ls( '.',
             names_only => 1,
             wanted     => qr/^\Q$prefix\E.*\.mrc$/,
